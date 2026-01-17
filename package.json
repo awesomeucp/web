@@ -1,0 +1,48 @@
+{
+  "name": "awesomeucp-web",
+  "version": "1.0.0",
+  "description": "Central hub for discovering and accessing tools built for the Universal Commerce Protocol ecosystem",
+  "author": "AwesomeUCP <hello@awesomeucp.com>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/awesomeucp/web.git"
+  },
+  "homepage": "https://awesomeucp.com",
+  "bugs": {
+    "url": "https://github.com/awesomeucp/web/issues"
+  },
+  "keywords": [
+    "ucp",
+    "universal-commerce-protocol",
+    "ai-commerce",
+    "nextjs",
+    "react"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "@vercel/analytics": "^1.6.1",
+    "next": "16.1.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
